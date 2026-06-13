@@ -1,0 +1,151 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>ESFE ÁGAPE</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<div class="sidebar">
+
+    <h2>ESFE ÁGAPE</h2>
+
+    <button onclick="alert('Inicio funciona')">
+        Inicio
+    </button>
+
+    <button onclick="mostrarVentana('registro')">
+        Registrar Estudiante
+    </button>
+
+    <button onclick="mostrarVentana('buscar')">
+        Buscar Estudiante
+    </button>
+
+    <button onclick="mostrarVentana('lista')">
+        Estudiantes Registrados
+    </button>
+
+</div>
+
+<div class="contenido">
+
+    <!-- INICIO -->
+
+    <div id="inicio" class="ventana">
+
+        <h1>Bienvenido</h1>
+
+        <p>
+            Sistema de Gestión de Carreras ESFE ÁGAPE.
+        </p>
+
+    </div>
+
+    <!-- REGISTRO -->
+
+    <div id="registro" class="ventana oculto">
+
+        <h1>Registrar Estudiante</h1>
+
+        <input
+                type="text"
+                id="nombre"
+                placeholder="Nombre">
+
+        <input
+                type="text"
+                id="carnet"
+                placeholder="Carnet">
+
+        <select id="anio">
+
+            <option>Primer Año</option>
+
+            <option>Segundo Año</option>
+
+        </select>
+
+        <select id="carrera">
+
+            <option>
+                Técnico en Ingeniería de Desarrollo de Software
+            </option>
+
+            <option>
+                Técnico en Ingeniería Eléctrica
+            </option>
+
+            <option>
+                Técnico en Gestión y Desarrollo Turístico
+            </option>
+
+            <option>
+                Técnico en Mercadeo
+            </option>
+
+        </select>
+
+        <button onclick="registrarEstudiante()">
+            Registrar
+        </button>
+
+    </div>
+
+    <!-- BUSCAR -->
+
+    <div id="buscar" class="ventana oculto">
+
+        <h1>Buscar Estudiante</h1>
+
+        <input
+                type="text"
+                id="datoBusqueda"
+                placeholder="Nombre o Carnet">
+
+        <button onclick="buscarEstudiante()">
+            Buscar
+        </button>
+
+        <div id="resultadoBusqueda"></div>
+
+    </div>
+
+    <!-- LISTA -->
+
+    <div id="lista" class="ventana oculto">
+
+        <h1>Estudiantes Registrados</h1>
+
+        <table>
+
+            <thead>
+
+            <tr>
+                <th>Nombre</th>
+                <th>Carnet</th>
+                <th>Año</th>
+                <th>Carrera</th>
+                <th>Acción</th>
+            </tr>
+
+            </thead>
+
+            <tbody id="tablaEstudiantes">
+
+            </tbody>
+
+        </table>
+
+    </div>
+
+</div>
+
+<script src="script.js"></script>
+<script>
+    alert("HTML funcionando");
+</script>
+</body>
+</html>
